@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OSY 315319 - Memory Allocation Comparator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>Memory Allocation Strategies Comparator</h1>
+      <p>First Fit, Best Fit & Worst Fit Partition Simulator (OSY 315319)</p>
+    </div>
+    <span id="best-badge" class="badge">Ready</span>
+  </header>
+
+  <section class="panel">
+    <form id="sim-form" class="form-row">
+      <label>
+        <span>Memory Blocks (KB, comma-separated)</span>
+        <input id="blocks-input" type="text" value="100, 500, 200, 300, 600" required>
+      </label>
+      <label>
+        <span>Process Sizes (KB, comma-separated)</span>
+        <input id="processes-input" type="text" value="212, 417, 112, 426" required>
+      </label>
+      <button type="submit">Compare Strategies</button>
+    </form>
+    <p id="error-box" class="error" hidden></p>
+  </section>
+
+  <main id="results-grid" class="grid"></main>
+
+  <script src="app.js"></script>
+</body>
+</html>
